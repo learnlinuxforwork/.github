@@ -46,6 +46,7 @@ These repos are private; each link opens a public page that explains how to requ
 |---|---|
 | 🔒 [**Linux-Engineer**](https://engineer.learnlinuxforwork.com) | One script that turns a fresh Ubuntu 26.04 LTS, RHEL 10.2, Rocky Linux 10 or NixOS 26.05 install into a DevOps / Linux engineer desktop. It checks your hardware first, then installs cloud CLIs, containers, Kubernetes, VirtualBox, networking and remote-access tools, plus a pre-configured OBS. Includes a 44-task path from beginner to expert. |
 | 🔒 [**OBS**](https://obs.learnlinuxforwork.com) | OBS Studio tuned for recording 1080p60 YouTube videos on Linux, with Intel QuickSync encoding, a clean mic chain and a lag-free webcam. Included in Linux-Engineer. |
+| 🔒 [**Linux-on-Mac**](https://github.com/learnlinuxforwork/Linux-on-Mac) | Guides for running Linux on Apple Mac hardware. The first guide fixes silent built-in speakers on iMac 18,x/19,1 and MacBook Pro 13,x/14,x (Cirrus CS8409): how to diagnose it, a reviewed third-party driver installed with DKMS, how to check it worked, and how to undo it. |
 
 ---
 
