@@ -38,15 +38,15 @@ Course websites are open to everyone; course repositories are private: contact
 | [**linux-govcac**](https://github.com/learnlinuxforwork/linux-govcac) | One script to set up CAC/PIV smartcard readers on government or corporate Linux desktops. |
 | [**vmware-workstation-linux**](https://github.com/learnlinuxforwork/vmware-workstation-linux) | Fix VMware Workstation on Secure Boot Linux (signs the `vmmon`/`vmnet` modules) — single machine or automated lab fleets. |
 
-## 🔒 Student repos (invitation only)
+## 🎓 Student Repos
 
-These repos are private; each link opens a public page that explains how to request access. To request access, contact **Shea's Tech** at [school@sheastech.io](mailto:school@sheastech.io).
+**Linux-Engineer** is public: anyone can download it and follow its tasks. The 🔒 repos are private; their links open a public page that explains how to request access. To request access, contact **Shea's Tech** at [school@sheastech.io](mailto:school@sheastech.io). **Fork** links on 🔒 repos work once you have access.
 
 | Repo | What it does |
 |---|---|
-| 🔒 [**Linux-Engineer**](https://engineer.learnlinuxforwork.com) | One script that turns a fresh Ubuntu 26.04 LTS, RHEL 10.2, Rocky Linux 10 or NixOS 26.05 install into a DevOps / Linux engineer desktop. It checks your hardware first, then installs cloud CLIs, containers, Kubernetes, VirtualBox, networking and remote-access tools, plus a pre-configured OBS. Includes a 44-task path from beginner to expert. |
-| 🔒 [**OBS**](https://obs.learnlinuxforwork.com) | OBS Studio tuned for recording 1080p60 YouTube videos on Linux, with Intel QuickSync encoding, a clean mic chain and a lag-free webcam. Included in Linux-Engineer. |
-| 🔒 [**Linux-on-Mac**](https://mac.learnlinuxforwork.com) | Guides and scripts for running Linux on Apple Mac hardware. The full guide and downloadable scripts are free on the public site under the AGPL. The first guide fixes silent built-in speakers on iMac 18,x/19,1 and MacBook Pro 13,x/14,x (Cirrus CS8409): check, install a reviewed driver with DKMS, verify, and undo. |
+| [**Linux-Engineer**](https://engineer.learnlinuxforwork.com) · [GitHub](https://github.com/learnlinuxforwork/Linux-Engineer) · [Fork](https://github.com/learnlinuxforwork/Linux-Engineer/fork) | One script that turns a fresh Ubuntu 26.04 LTS, RHEL 10.2, Rocky Linux 10 or NixOS 26.05 install into a DevOps / Linux engineer desktop. It checks your hardware first, then installs cloud CLIs, containers, Kubernetes, VirtualBox, networking and remote-access tools, plus a pre-configured OBS. Includes a 44-task path from beginner to expert. |
+| 🔒 [**OBS**](https://obs.learnlinuxforwork.com) · [Fork](https://github.com/learnlinuxforwork/OBS/fork) | OBS Studio tuned for recording 1080p60 YouTube videos on Linux, with Intel QuickSync encoding, a clean mic chain and a lag-free webcam. Included in Linux-Engineer. |
+| 🔒 [**Linux-on-Mac**](https://mac.learnlinuxforwork.com) · [Fork](https://github.com/learnlinuxforwork/Linux-on-Mac/fork) | Guides and scripts for running Linux on Apple Mac hardware. The full guide and downloadable scripts are free on the public site under the AGPL. The first guide fixes silent built-in speakers on iMac 18,x/19,1 and MacBook Pro 13,x/14,x (Cirrus CS8409): check, install a reviewed driver with DKMS, verify, and undo. |
 
 ---
 
@@ -59,7 +59,7 @@ These repos are private; each link opens a public page that explains how to requ
 - **Moving into security?** → [securityplusv8](https://securityplusv8.learnlinuxforwork.com), the industry-baseline cert most security job postings name by name
 - **Heading toward a DevOps/cloud role?** → [aws-devops](https://aws.learnlinuxforwork.com)
 - **Running Linux as your work desktop?** → [linux-desktop-for-work](https://github.com/learnlinuxforwork/linux-desktop-for-work)
-- **Enrolled student setting up an engineering workstation?** → [**Linux-Engineer**](https://engineer.learnlinuxforwork.com) (contact [school@sheastech.io](mailto:school@sheastech.io) for access)
+- **Enrolled student setting up an engineering workstation?** → [**Linux-Engineer**](https://engineer.learnlinuxforwork.com): free to download, with 44 hands-on tasks
 
 ## Contributing
 
