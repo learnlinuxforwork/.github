@@ -30,7 +30,9 @@ Course websites are open to everyone; course repositories are private: contact
 > The course sites (**rhcsa**, **rhce**, **rhcsalabs**, **lfcs**, **lpi-essentials**, **securityplusv8**, **aws-devops**) are released under the [GNU AGPL v3.0 or later](https://learnlinuxforwork.com/license) and covered by the
 > [Learn Linux for Work terms and conditions](https://learnlinuxforwork.com/terms).
 
-## 🖥️ Desktop & workplace tooling
+## 🖥️ Linux Desktop for Work
+
+📘 **Course:** [Linux Desktop for Work](https://learnlinuxforwork.com/courses/linux-desktop-for-work): turn a Linux desktop into your daily work machine.
 
 | Repo | What it does |
 |---|---|
@@ -58,7 +60,7 @@ These repos are public: anyone can download them, fork them and follow along. Ea
 - **Passed the RHCSA and want to automate with Ansible?** → [rhce](https://rhce.learnlinuxforwork.com): one hands-on lab for every EX294 objective, plus ten mock exams
 - **Moving into security?** → [securityplusv8](https://securityplusv8.learnlinuxforwork.com), the industry-baseline cert most security job postings name by name
 - **Heading toward a DevOps/cloud role?** → [aws-devops](https://aws.learnlinuxforwork.com)
-- **Running Linux as your work desktop?** → [linux-desktop-for-work](https://github.com/learnlinuxforwork/linux-desktop-for-work)
+- **Running Linux as your work desktop?** → the [Linux Desktop for Work](https://learnlinuxforwork.com/courses/linux-desktop-for-work) course
 - **Enrolled student setting up an engineering workstation?** → [**Linux-Engineer**](https://engineer.learnlinuxforwork.com): free to download, with 44 hands-on tasks
 
 ## Contributing
