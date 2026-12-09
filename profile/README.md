@@ -27,7 +27,7 @@ Course websites are open to everyone; course repositories are private: contact
 > [!NOTE]
 > 🔒 The course repositories are **private**; each link above opens the course's public website.
 > To get access to a repository, contact **Shea's Tech** at [school@sheastech.io](mailto:school@sheastech.io).
-> The course sites (**rhcsa**, **rhce**, **rhcsalabs**, **lfcs**, **lpi-essentials**, **securityplusv8**, **aws-devops**) are released under the [MIT License](https://opensource.org/license/mit) and covered by the
+> The course sites (**rhcsa**, **rhce**, **rhcsalabs**, **lfcs**, **lpi-essentials**, **securityplusv8**, **aws-devops**) are released under the [GNU AGPL v3.0 or later](https://learnlinuxforwork.com/license) and covered by the
 > [Learn Linux for Work terms and conditions](https://learnlinuxforwork.com/terms).
 
 ## 🖥️ Desktop & workplace tooling
@@ -40,13 +40,13 @@ Course websites are open to everyone; course repositories are private: contact
 
 ## 🎓 Student Repos
 
-**Linux-Engineer** is public: anyone can download it and follow its tasks. The 🔒 repos are private; their links open a public page that explains how to request access. To request access, contact **Shea's Tech** at [school@sheastech.io](mailto:school@sheastech.io). **Fork** links on 🔒 repos work once you have access.
+These repos are public: anyone can download them, fork them and follow along. Each one keeps its own public page. Questions? Contact **Shea's Tech** at [school@sheastech.io](mailto:school@sheastech.io).
 
 | Repo | What it does |
 |---|---|
 | [**Linux-Engineer**](https://engineer.learnlinuxforwork.com) · [GitHub](https://github.com/learnlinuxforwork/Linux-Engineer) · [Fork](https://github.com/learnlinuxforwork/Linux-Engineer/fork) | One script that turns a fresh Ubuntu 26.04 LTS, RHEL 10.2, Rocky Linux 10 or NixOS 26.05 install into a DevOps / Linux engineer desktop. It checks your hardware first, then installs cloud CLIs, containers, Kubernetes, VirtualBox, networking and remote-access tools, plus a pre-configured OBS. Includes a 44-task path from beginner to expert. |
-| 🔒 [**OBS**](https://obs.learnlinuxforwork.com) · [Fork](https://github.com/learnlinuxforwork/OBS/fork) | OBS Studio tuned for recording 1080p60 YouTube videos on Linux, with Intel QuickSync encoding, a clean mic chain and a lag-free webcam. Included in Linux-Engineer. |
-| 🔒 [**Linux-on-Mac**](https://mac.learnlinuxforwork.com) · [Fork](https://github.com/learnlinuxforwork/Linux-on-Mac/fork) | Guides and scripts for running Linux on Apple Mac hardware. The full guide and downloadable scripts are free on the public site under the AGPL. The first guide fixes silent built-in speakers on iMac 18,x/19,1 and MacBook Pro 13,x/14,x (Cirrus CS8409): check, install a reviewed driver with DKMS, verify, and undo. |
+| [**OBS**](https://obs.learnlinuxforwork.com) · [GitHub](https://github.com/learnlinuxforwork/OBS) · [Fork](https://github.com/learnlinuxforwork/OBS/fork) | OBS Studio tuned for recording 1080p60 YouTube videos on Linux, with Intel QuickSync encoding, a clean mic chain and a lag-free webcam. Included in Linux-Engineer. |
+| [**Linux-on-Mac**](https://mac.learnlinuxforwork.com) · [GitHub](https://github.com/learnlinuxforwork/Linux-on-Mac) · [Fork](https://github.com/learnlinuxforwork/Linux-on-Mac/fork) | Guides and scripts for running Linux on Apple Mac hardware. The full guide and downloadable scripts are free on the public site under the AGPL. The first guide fixes silent built-in speakers on iMac 18,x/19,1 and MacBook Pro 13,x/14,x (Cirrus CS8409): check, install a reviewed driver with DKMS, verify, and undo. |
 
 ---
 
@@ -65,5 +65,5 @@ Course websites are open to everyone; course repositories are private: contact
 
 Issues and pull requests are welcome on the public repos, and on the private
 course repos once you have access: fixes, clarifications, extra labs, or notes
-on newer distro/exam versions. Found a problem in **rhcsalabs**? Use *Report a Problem* at the bottom of the menu on [rhcsalabs.learnlinuxforwork.com](https://rhcsalabs.learnlinuxforwork.com) for how to request access and open an issue. Courses and new projects are released under the [MIT License](https://opensource.org/license/mit) unless noted otherwise,
+on newer distro/exam versions. Found a problem in **rhcsalabs**? Use *Report a Problem* at the bottom of the menu on [rhcsalabs.learnlinuxforwork.com](https://rhcsalabs.learnlinuxforwork.com) for how to request access and open an issue. All Learn Linux for Work repositories are released under the [GNU AGPL v3.0 or later](https://learnlinuxforwork.com/license),
 and use of the courses is covered by the [terms and conditions](https://learnlinuxforwork.com/terms).
