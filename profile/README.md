@@ -39,6 +39,7 @@ Course websites are open to everyone; course repositories are private: contact
 | [**linux-desktop-for-work**](https://github.com/learnlinuxforwork/linux-desktop-for-work) | Turning a Linux desktop into a daily work machine. |
 | [**linux-govcac**](https://github.com/learnlinuxforwork/linux-govcac) | One script to set up CAC/PIV smartcard readers on government or corporate Linux desktops. |
 | [**vmware-workstation-linux**](https://github.com/learnlinuxforwork/vmware-workstation-linux) | Fix VMware Workstation on Secure Boot Linux (signs the `vmmon`/`vmnet` modules) — single machine or automated lab fleets. |
+| [**tailremote**](https://github.com/learnlinuxforwork/tailremote) | 0.5 MB peer-to-peer remote desktop host, packaged and tested as an Ubuntu `.deb` and a Rocky Linux / RHEL `.rpm`, with macOS still supported. A fork of [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) by Lewis Orton. Public page: [rdp.learnlinuxforwork.com](https://rdp.learnlinuxforwork.com). |
 
 ## 🎓 Student Repos
 
